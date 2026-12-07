@@ -1,4 +1,4 @@
-# Kirby-Soft-and-Wet-Singlefile-1.2.8
+# Kirby-Soft-and-Wet-Singlefile
 Ported single file By Phase_Faux (PhaseP/Me) of Kirby Soft and Wet  by MegaStrimp (https://github.com/MegaStrimp)
 
 
